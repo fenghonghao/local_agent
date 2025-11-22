@@ -1,0 +1,10 @@
+litellm
+jupyter-client
+ipykernel
+pillow
+python-dotenv
+matplotlib
+numpy
+pandas
+requests
+scikit-learn
