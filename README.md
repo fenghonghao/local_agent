@@ -13,6 +13,8 @@
    pip install -r requirements.txt
    ```
 
+2. 在main.py中修改你的api_key和model
+
 ## 运行
 
 ```bash
